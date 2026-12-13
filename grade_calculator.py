@@ -1,9 +1,12 @@
 # Student Grade Calculator
 # Beginner Python project
 
+name = "Ali"
+marks = 75
+
 print("=== Student Grade Calculator ===")
-print("Student Name:", Ali)
-print("Marks:", 75)
+print("Student Name:", name)
+print("Marks:", marks)
 
 if marks >= 80:
     grade = "A"
